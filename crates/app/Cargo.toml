@@ -1,0 +1,78 @@
+[package]
+name = "noonline"
+description = "World clock and meeting planner for the macOS menu bar"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+publish.workspace = true
+
+[features]
+# Adds `--self-test` and `--screenshots`. Never part of a release build.
+# The long-run check asks Core Graphics whether the display is dark.
+dev-tools = [
+    "objc2-core-graphics/CGDirectDisplay",
+    "objc2-core-graphics/CGDisplayConfiguration",
+    "objc2-core-graphics/libc",
+]
+
+[dependencies]
+noonline-core = { path = "../core" }
+block2 = "0.6.2"
+chrono = { version = "0.4.46", default-features = false, features = ["std", "now"] }
+objc2 = "0.6.5"
+objc2-core-graphics = { version = "0.3.2", default-features = false, features = ["std", "CGImage", "objc2"] }
+objc2-quartz-core = { version = "0.3.2", default-features = false, features = ["std", "objc2-core-foundation", "CALayer", "CATransaction"] }
+tracing = { version = "0.1.45", default-features = false, features = ["std"] }
+tracing-subscriber = { version = "0.3.24", default-features = false, features = ["fmt", "std"] }
+
+[dependencies.objc2-foundation]
+version = "0.3.2"
+default-features = false
+features = [
+    "std", "block2", "objc2-core-foundation",
+    "NSArray", "NSAttributedString", "NSBundle", "NSData", "NSDate", "NSDictionary", "NSEnumerator",
+    "NSError", "NSGeometry", "NSIndexSet", "NSLocale", "NSNotification", "NSObjCRuntime", "NSObject",
+    "NSOperation", "NSRange", "NSRunLoop", "NSString", "NSTimeZone", "NSTimer", "NSURL", "NSUserDefaults", "NSValue",
+]
+
+[dependencies.objc2-app-kit]
+version = "0.3.2"
+default-features = false
+features = [
+    "std", "block2", "objc2-core-foundation", "objc2-core-graphics", "objc2-quartz-core",
+    "NSAccessibility", "NSAccessibilityConstants", "NSAccessibilityProtocols", "NSAlert", "NSAppearance",
+    "NSApplication", "NSAttributedString", "NSBezierPath", "NSBitmapImageRep", "NSBox", "NSButton",
+    "NSCell", "NSClipView", "NSColor", "NSControl", "NSDatePicker", "NSDatePickerCell", "NSDragging",
+    "NSEvent", "NSFont", "NSFontDescriptor", "NSGradient", "NSGraphics", "NSGraphicsContext", "NSGridView", "NSImage",
+    "NSImageRep", "NSImageView", "NSLayoutAnchor", "NSLayoutConstraint", "NSMenu",
+    "NSMenuItem", "NSOpenPanel", "NSPanel", "NSParagraphStyle", "NSPasteboard", "NSPasteboardItem", "NSPopUpButton",
+    "NSPopover", "NSResponder", "NSRunningApplication", "NSSavePanel", "NSScreen", "NSScrollView",
+    "NSSearchField", "NSSegmentedControl", "NSStackView", "NSStatusBar", "NSStatusBarButton",
+    "NSStatusItem", "NSStringDrawing", "NSTabViewController", "NSTabViewItem",
+    "NSTableColumn", "NSTableHeaderView", "NSTableView", "NSText", "NSTextField", "NSTextView", "NSUserInterfaceItemIdentification", "NSUserInterfaceLayout",
+    "NSView", "NSViewController", "NSWindow", "NSWorkspace",
+]
+
+[dependencies.objc2-service-management]
+version = "0.3.2"
+default-features = false
+features = ["std", "objc2", "objc2-foundation", "SMAppService"]
+
+[lints.rust]
+unsafe_op_in_unsafe_fn = "deny"
+
+[lints.clippy]
+undocumented_unsafe_blocks = "deny"
+
+# Only for `examples/icon.rs`.
+[dev-dependencies.objc2-foundation]
+version = "0.3.2"
+default-features = false
+features = ["NSAffineTransform"]
+
+[dev-dependencies.objc2-app-kit]
+version = "0.3.2"
+default-features = false
+features = ["NSAffineTransform", "NSColorSpace"]

@@ -1,0 +1,190 @@
+# Large cities that share another city's zone in zone.tab.
+# City<TAB>ISO 3166 code<TAB>IANA identifier
+Boston	US	America/New_York
+Washington	US	America/New_York
+Philadelphia	US	America/New_York
+Atlanta	US	America/New_York
+Miami	US	America/New_York
+Orlando	US	America/New_York
+Charlotte	US	America/New_York
+Pittsburgh	US	America/New_York
+Raleigh	US	America/New_York
+Cleveland	US	America/New_York
+Columbus	US	America/New_York
+Baltimore	US	America/New_York
+Buffalo	US	America/New_York
+Dallas	US	America/Chicago
+Houston	US	America/Chicago
+Austin	US	America/Chicago
+San Antonio	US	America/Chicago
+Minneapolis	US	America/Chicago
+New Orleans	US	America/Chicago
+Nashville	US	America/Chicago
+Kansas City	US	America/Chicago
+St Louis	US	America/Chicago
+Milwaukee	US	America/Chicago
+Memphis	US	America/Chicago
+Oklahoma City	US	America/Chicago
+Salt Lake City	US	America/Denver
+Albuquerque	US	America/Denver
+Colorado Springs	US	America/Denver
+San Francisco	US	America/Los_Angeles
+Seattle	US	America/Los_Angeles
+San Diego	US	America/Los_Angeles
+Portland	US	America/Los_Angeles
+Las Vegas	US	America/Los_Angeles
+San Jose	US	America/Los_Angeles
+Sacramento	US	America/Los_Angeles
+Silicon Valley	US	America/Los_Angeles
+Ottawa	CA	America/Toronto
+Montreal	CA	America/Toronto
+Quebec City	CA	America/Toronto
+Hamilton	CA	America/Toronto
+Mississauga	CA	America/Toronto
+Calgary	CA	America/Edmonton
+Victoria	CA	America/Vancouver
+Saskatoon	CA	America/Regina
+Guadalajara	MX	America/Mexico_City
+Puebla	MX	America/Mexico_City
+Rio de Janeiro	BR	America/Sao_Paulo
+Brasilia	BR	America/Sao_Paulo
+Belo Horizonte	BR	America/Sao_Paulo
+Curitiba	BR	America/Sao_Paulo
+Porto Alegre	BR	America/Sao_Paulo
+Medellin	CO	America/Bogota
+Cali	CO	America/Bogota
+Quito	EC	America/Guayaquil
+Edinburgh	GB	Europe/London
+Manchester	GB	Europe/London
+Birmingham	GB	Europe/London
+Glasgow	GB	Europe/London
+Cardiff	GB	Europe/London
+Belfast	GB	Europe/London
+Liverpool	GB	Europe/London
+Leeds	GB	Europe/London
+Bristol	GB	Europe/London
+Cambridge	GB	Europe/London
+Oxford	GB	Europe/London
+Cork	IE	Europe/Dublin
+Galway	IE	Europe/Dublin
+Munich	DE	Europe/Berlin
+Frankfurt	DE	Europe/Berlin
+Hamburg	DE	Europe/Berlin
+Cologne	DE	Europe/Berlin
+Stuttgart	DE	Europe/Berlin
+Dusseldorf	DE	Europe/Berlin
+Lyon	FR	Europe/Paris
+Marseille	FR	Europe/Paris
+Toulouse	FR	Europe/Paris
+Nice	FR	Europe/Paris
+Barcelona	ES	Europe/Madrid
+Valencia	ES	Europe/Madrid
+Seville	ES	Europe/Madrid
+Milan	IT	Europe/Rome
+Naples	IT	Europe/Rome
+Turin	IT	Europe/Rome
+Florence	IT	Europe/Rome
+Venice	IT	Europe/Rome
+Rotterdam	NL	Europe/Amsterdam
+The Hague	NL	Europe/Amsterdam
+Eindhoven	NL	Europe/Amsterdam
+Utrecht	NL	Europe/Amsterdam
+Antwerp	BE	Europe/Brussels
+Geneva	CH	Europe/Zurich
+Basel	CH	Europe/Zurich
+Bern	CH	Europe/Zurich
+Lausanne	CH	Europe/Zurich
+Salzburg	AT	Europe/Vienna
+Krakow	PL	Europe/Warsaw
+Wroclaw	PL	Europe/Warsaw
+Gdansk	PL	Europe/Warsaw
+Porto	PT	Europe/Lisbon
+Gothenburg	SE	Europe/Stockholm
+Malmo	SE	Europe/Stockholm
+Bergen	NO	Europe/Oslo
+Brno	CZ	Europe/Prague
+St Petersburg	RU	Europe/Moscow
+Ankara	TR	Europe/Istanbul
+Izmir	TR	Europe/Istanbul
+Lviv	UA	Europe/Kyiv
+Odesa	UA	Europe/Kyiv
+Thessaloniki	GR	Europe/Athens
+Cluj-Napoca	RO	Europe/Bucharest
+Mumbai	IN	Asia/Kolkata
+Delhi	IN	Asia/Kolkata
+New Delhi	IN	Asia/Kolkata
+Bengaluru	IN	Asia/Kolkata
+Bangalore	IN	Asia/Kolkata
+Chennai	IN	Asia/Kolkata
+Hyderabad	IN	Asia/Kolkata
+Pune	IN	Asia/Kolkata
+Ahmedabad	IN	Asia/Kolkata
+Kochi	IN	Asia/Kolkata
+Jaipur	IN	Asia/Kolkata
+Kandy	LK	Asia/Colombo
+Jaffna	LK	Asia/Colombo
+Galle	LK	Asia/Colombo
+Sri Jayawardenepura Kotte	LK	Asia/Colombo
+Lahore	PK	Asia/Karachi
+Islamabad	PK	Asia/Karachi
+Rawalpindi	PK	Asia/Karachi
+Chittagong	BD	Asia/Dhaka
+Abu Dhabi	AE	Asia/Dubai
+Sharjah	AE	Asia/Dubai
+Jeddah	SA	Asia/Riyadh
+Mecca	SA	Asia/Riyadh
+Medina	SA	Asia/Riyadh
+Dammam	SA	Asia/Riyadh
+Tel Aviv	IL	Asia/Jerusalem
+Haifa	IL	Asia/Jerusalem
+Beijing	CN	Asia/Shanghai
+Shenzhen	CN	Asia/Shanghai
+Guangzhou	CN	Asia/Shanghai
+Chengdu	CN	Asia/Shanghai
+Hangzhou	CN	Asia/Shanghai
+Wuhan	CN	Asia/Shanghai
+Osaka	JP	Asia/Tokyo
+Kyoto	JP	Asia/Tokyo
+Yokohama	JP	Asia/Tokyo
+Nagoya	JP	Asia/Tokyo
+Sapporo	JP	Asia/Tokyo
+Fukuoka	JP	Asia/Tokyo
+Busan	KR	Asia/Seoul
+Incheon	KR	Asia/Seoul
+Hanoi	VN	Asia/Ho_Chi_Minh
+Da Nang	VN	Asia/Ho_Chi_Minh
+Saigon	VN	Asia/Ho_Chi_Minh
+Bandung	ID	Asia/Jakarta
+Surabaya	ID	Asia/Jakarta
+Bali	ID	Asia/Makassar
+Denpasar	ID	Asia/Makassar
+Cebu	PH	Asia/Manila
+Davao	PH	Asia/Manila
+Quezon City	PH	Asia/Manila
+Penang	MY	Asia/Kuala_Lumpur
+Johor Bahru	MY	Asia/Kuala_Lumpur
+Chiang Mai	TH	Asia/Bangkok
+Phuket	TH	Asia/Bangkok
+Naypyidaw	MM	Asia/Yangon
+Astana	KZ	Asia/Almaty
+Canberra	AU	Australia/Sydney
+Newcastle	AU	Australia/Sydney
+Wollongong	AU	Australia/Sydney
+Geelong	AU	Australia/Melbourne
+Gold Coast	AU	Australia/Brisbane
+Cairns	AU	Australia/Brisbane
+Wellington	NZ	Pacific/Auckland
+Christchurch	NZ	Pacific/Auckland
+Queenstown	NZ	Pacific/Auckland
+Cape Town	ZA	Africa/Johannesburg
+Durban	ZA	Africa/Johannesburg
+Pretoria	ZA	Africa/Johannesburg
+Abuja	NG	Africa/Lagos
+Mombasa	KE	Africa/Nairobi
+Rabat	MA	Africa/Casablanca
+Marrakesh	MA	Africa/Casablanca
+Alexandria	EG	Africa/Cairo
+Dodoma	TZ	Africa/Dar_es_Salaam
+Zanzibar	TZ	Africa/Dar_es_Salaam
+Yamoussoukro	CI	Africa/Abidjan
+Rosario	AR	America/Argentina/Buenos_Aires

@@ -1,0 +1,19 @@
+[package]
+name = "noonline-core"
+description = "Clock, time zone, planning and configuration logic for Noonline. No AppKit."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+publish.workspace = true
+
+[dependencies]
+chrono = { version = "0.4.46", default-features = false, features = ["std", "now"] }
+chrono-tz = "0.10.4"
+serde = { version = "1.0.230", features = ["derive"] }
+serde_json = "1.0.157"
+tracing = { version = "0.1.45", default-features = false, features = ["std"] }
+
+[dev-dependencies]
+tempfile = "3.27.0"
