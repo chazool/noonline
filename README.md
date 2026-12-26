@@ -69,8 +69,20 @@ the popover's arrow and translucency.
 
 ## Install
 
-There is no download yet, so build the app yourself. You need the Xcode Command
-Line Tools (`xcode-select --install`) and Rust 1.88 or later.
+1. Download `Noonline-1.0.0.dmg` from the
+   [latest release](https://github.com/chazool/noonline/releases/latest), open
+   it and drag Noonline to Applications.
+2. Open it. It appears in the menu bar and has no Dock icon.
+
+The download is not notarized by Apple, so macOS blocks it the first time it is
+opened. Try to open it once, then allow it in **System Settings › Privacy &
+Security › Open Anyway**. An app that you build yourself runs on the Mac that
+built it without this step.
+
+### Build from source
+
+You need the Xcode Command Line Tools (`xcode-select --install`) and Rust 1.88
+or later.
 
 ```sh
 git clone https://github.com/chazool/noonline.git
@@ -79,15 +91,8 @@ scripts/build-app.sh
 open dist
 ```
 
-1. Drag `Noonline.app` from `dist` to Applications.
-2. Open it. It appears in the menu bar and has no Dock icon.
-
-`scripts/build-dmg.sh` then packs the app into `dist/Noonline-1.0.0.dmg`.
-
-An app built this way runs on the Mac that built it. On another Mac, a build
-that is not notarized is blocked the first time it is opened. Either
-[notarize it](#sign-and-notarize), or allow it in **System Settings › Privacy &
-Security › Open Anyway**.
+Drag `Noonline.app` from `dist` to Applications. `scripts/build-dmg.sh` then
+packs the app into `dist/Noonline-1.0.0.dmg`.
 
 ### Uninstall
 

@@ -9,6 +9,9 @@
 set -euo pipefail
 cd "$(dirname "$0")/.."
 export MACOSX_DEPLOYMENT_TARGET=13.0
+# Panic messages hold the paths of the crates' source files. Without this they
+# would put this Mac's home folder, and so the user's name, into the app.
+export RUSTFLAGS="${RUSTFLAGS:-} --remap-path-prefix=$HOME=~"
 
 case "$(uname -m)" in
     arm64) targets=(aarch64-apple-darwin) ;;
